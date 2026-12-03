@@ -1,0 +1,1420 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Professional Graphic Designer | Logo, Branding & Creative Design Studio</title>
+<meta name="description" content="Professional graphic design services for businesses. Get creative logo design, branding, social media posts, banners, brochures, business cards and marketing designs. Contact our graphic design studio today.">
+<meta name="keywords" content="graphic designer, graphic design studio, logo design, branding, social media design, poster design, banner design, brochure design, business card design, creative designer, graphic designer in India">
+<meta name="author" content="Creative Design Studio">
+<meta name="theme-color" content="#11101c">
+
+<meta property="og:title" content="Creative Design Studio | Professional Graphic Design">
+<meta property="og:description" content="Creative ideas. Powerful designs. Professional branding.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #11101c;
+  --panel: #1b1929;
+  --purple: #9b72ff;
+  --blue: #4ecbff;
+  --orange: #ff8b4a;
+  --white: #ffffff;
+  --muted: #aaa8bd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, textarea, select {
+  font-family: inherit;
+}
+
+.container {
+  max-width: 1200px;
+  width: 90%;
+  margin: auto;
+}
+
+.topbar {
+  background: #211d34;
+  color: #d9ccff;
+  text-align: center;
+  padding: 10px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(17,16,28,.94);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid #ffffff12;
+}
+
+.navbar {
+  max-width: 1250px;
+  width: 92%;
+  margin: auto;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.logo span { color: var(--purple); }
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  align-items: center;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #d3d1df;
+  font-size: 12px;
+  font-weight: 600;
+  transition: .3s;
+}
+
+.nav-links a:hover { color: var(--blue); }
+
+.nav-btn {
+  background: var(--purple);
+  color: white !important;
+  padding: 12px 19px;
+  border-radius: 7px;
+}
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.hero {
+  position: relative;
+  min-height: 680px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 80% 40%, #5530a44a, transparent 40%),
+    radial-gradient(ellipse at 15% 90%, #126c9640, transparent 35%),
+    var(--bg);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 35px;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.tag {
+  display: inline-block;
+  color: var(--blue);
+  background: #4ecbff13;
+  border: 1px solid #4ecbff40;
+  border-radius: 30px;
+  padding: 9px 15px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 24px;
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(43px, 6vw, 76px);
+  line-height: 1.04;
+  letter-spacing: -3px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #a980ff, #4ecbff, #ff9a62);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero-content > p {
+  color: var(--muted);
+  line-height: 1.9;
+  font-size: 14px;
+  max-width: 520px;
+  margin: 25px 0 32px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 15px 23px;
+  background: linear-gradient(120deg, #9b72ff, #6e57e8);
+  border-radius: 7px;
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  transition: .3s;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px #9b72ff45;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #ffffff40;
+  margin-left: 10px;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.design-card {
+  width: min(100%, 450px);
+  aspect-ratio: 1 / 1.05;
+  position: relative;
+  border-radius: 22px;
+  padding: 18px;
+  background: linear-gradient(135deg, #30244e, #171e3a);
+  border: 1px solid #ffffff25;
+  box-shadow: 0 30px 90px #0008;
+  transform: rotate(-3deg);
+}
+
+.design-art {
+  height: 100%;
+  border-radius: 13px;
+  overflow: hidden;
+  position: relative;
+  background:
+    radial-gradient(circle at 75% 25%, #ffad5e, transparent 25%),
+    radial-gradient(circle at 20% 80%, #4bdbed, transparent 32%),
+    linear-gradient(140deg, #7138b9, #151a40 75%);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 30px;
+}
+
+.art-circle {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  border: 2px solid #ffffff80;
+  border-radius: 50%;
+  right: -30px;
+  top: 65px;
+  box-shadow: 0 0 50px #c19aff70;
+}
+
+.art-circle:before {
+  content: "";
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  border: 1px solid #ffffff80;
+  border-radius: 50%;
+  top: 38px;
+  left: -60px;
+}
+
+.art-label {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.art-title {
+  position: relative;
+  z-index: 1;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(38px, 5vw, 65px);
+  font-weight: 700;
+  line-height: .95;
+}
+
+.art-bottom {
+  position: relative;
+  z-index: 2;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.floating-label {
+  position: absolute;
+  background: #252137;
+  border: 1px solid #ffffff30;
+  border-radius: 12px;
+  padding: 14px 18px;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 10px 30px #0006;
+}
+
+.label-one {
+  top: 55px;
+  left: -10px;
+  color: var(--blue);
+}
+
+.label-two {
+  bottom: 60px;
+  right: -5px;
+  color: #ffae77;
+}
+
+.stats {
+  border-top: 1px solid #ffffff15;
+  border-bottom: 1px solid #ffffff15;
+  background: #191726;
+  padding: 27px 0;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  text-align: center;
+  gap: 15px;
+}
+
+.stat strong {
+  display: block;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 27px;
+  color: var(--blue);
+}
+
+.stat span {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+section { padding: 95px 0; }
+
+.section-head {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.section-head .tag { margin-bottom: 17px; }
+
+.section-head h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(32px, 5vw, 48px);
+  letter-spacing: -1.5px;
+}
+
+.section-head p {
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: linear-gradient(145deg, #211f32, #191725);
+  border: 1px solid #ffffff12;
+  padding: 30px;
+  border-radius: 15px;
+  transition: .35s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: #9b72ff90;
+  box-shadow: 0 15px 35px #0003;
+}
+
+.service-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  font-size: 26px;
+  background: #9b72ff20;
+  border-radius: 13px;
+  margin-bottom: 22px;
+}
+
+.service-card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.portfolio {
+  background: #191726;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.portfolio-card {
+  position: relative;
+  min-height: 290px;
+  border-radius: 14px;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 100%;
+  min-height: 290px;
+  display: block;
+  object-fit: cover;
+  transition: .6s;
+}
+
+.portfolio-card:hover img { transform: scale(1.08); }
+
+.portfolio-card:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(transparent 30%, #090813ed);
+}
+
+.portfolio-info {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  z-index: 2;
+}
+
+.portfolio-info span {
+  color: var(--blue);
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.portfolio-info h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 22px;
+  margin-top: 5px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.about-art {
+  min-height: 430px;
+  border-radius: 20px;
+  padding: 35px;
+  background:
+    radial-gradient(circle at 80% 20%, #ff9d5c, transparent 25%),
+    radial-gradient(circle at 20% 80%, #56c9ed, transparent 30%),
+    linear-gradient(140deg, #6c48b5, #222044);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-art-inner {
+  border: 1px solid #ffffff70;
+  padding: 35px;
+  width: 100%;
+  text-align: center;
+}
+
+.about-art-inner h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(40px, 5vw, 65px);
+  line-height: .95;
+}
+
+.about-art-inner p {
+  letter-spacing: 4px;
+  font-size: 10px;
+  margin-top: 20px;
+}
+
+.about-text h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(35px, 4vw, 48px);
+  line-height: 1.1;
+  margin-bottom: 22px;
+}
+
+.about-text p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+.check-list {
+  list-style: none;
+  margin: 24px 0;
+}
+
+.check-list li {
+  padding: 10px 0;
+  color: #d9d6e6;
+  font-size: 12px;
+}
+
+.check-list li:before {
+  content: "✦";
+  color: var(--blue);
+  margin-right: 12px;
+}
+
+.process {
+  background: #191726;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 18px;
+}
+
+.process-card {
+  border: 1px solid #ffffff15;
+  border-radius: 13px;
+  padding: 27px 22px;
+}
+
+.process-number {
+  color: var(--purple);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 34px;
+  font-weight: 700;
+}
+
+.process-card h3 {
+  margin: 12px 0;
+  font-size: 16px;
+}
+
+.process-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+}
+
+.trust-card {
+  background: #211f32;
+  border: 1px solid #ffffff12;
+  border-radius: 13px;
+  padding: 30px;
+}
+
+.trust-card h3 {
+  color: var(--blue);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.trust-card p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.cta {
+  background:
+    radial-gradient(circle at 80% 30%, #9b72ff40, transparent 35%),
+    linear-gradient(120deg, #292046, #1c1a2c);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cta h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(35px,5vw,55px);
+  margin-bottom: 18px;
+}
+
+.cta p {
+  color: #c2bdd3;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 600px;
+  margin: 0 auto 28px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 50px;
+}
+
+.contact-info h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+.contact-info > p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  margin-bottom: 25px;
+}
+
+.contact-detail {
+  border-bottom: 1px solid #ffffff18;
+  padding: 16px 0;
+}
+
+.contact-detail strong {
+  display: block;
+  color: var(--purple);
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin-bottom: 7px;
+}
+
+.contact-detail a, .contact-detail span {
+  font-size: 13px;
+  color: #e4e0ef;
+  overflow-wrap: anywhere;
+}
+
+.contact-form {
+  background: #201e30;
+  border: 1px solid #ffffff16;
+  padding: 35px;
+  border-radius: 15px;
+}
+
+.contact-form h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+  margin-bottom: 23px;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  background: #151421;
+  border: 1px solid #ffffff20;
+  padding: 15px;
+  border-radius: 7px;
+  color: white;
+  margin-bottom: 15px;
+  outline: none;
+  font-size: 12px;
+}
+
+.contact-form select option { background: #171525; }
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  border-color: var(--purple);
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.contact-form button { width: 100%; }
+
+.form-note {
+  font-size: 10px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-top: 13px;
+}
+
+footer {
+  background: #0b0a12;
+  padding: 55px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 45px;
+  padding-bottom: 40px;
+}
+
+.footer-logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 27px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.footer-logo span { color: var(--purple); }
+
+.footer-grid p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.9;
+  max-width: 400px;
+}
+
+.footer-grid h4 {
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.footer-grid a {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+.footer-grid a:hover { color: var(--blue); }
+
+.copyright {
+  border-top: 1px solid #ffffff15;
+  padding-top: 23px;
+  text-align: center;
+  color: #777487;
+  font-size: 10px;
+}
+
+.whatsapp {
+  position: fixed;
+  z-index: 999;
+  bottom: 22px;
+  right: 22px;
+  width: 57px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #20c96b;
+  color: white;
+  font-size: 28px;
+  box-shadow: 0 8px 25px #0006;
+  transition: .3s;
+}
+
+.whatsapp:hover { transform: scale(1.1); }
+
+.reveal {
+  opacity: 0;
+  transform: translateY(35px);
+  transition: opacity .8s ease, transform .8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media(max-width:900px) {
+  .menu-btn { display: block; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 80px;
+    left: 0;
+    width: 100%;
+    background: #171525;
+    flex-direction: column;
+    padding: 25px;
+    gap: 25px;
+    border-bottom: 1px solid #ffffff20;
+  }
+
+  .nav-links.active { display: flex; }
+
+  .hero-grid { grid-template-columns: 1fr; }
+
+  .hero-visual { max-width: 520px; width: 100%; margin: 20px auto 0; }
+
+  .services-grid, .portfolio-grid { grid-template-columns: repeat(2,1fr); }
+
+  .about-grid, .contact-grid { grid-template-columns: 1fr; }
+
+  .process-grid { grid-template-columns: repeat(2,1fr); }
+
+  .trust-grid { grid-template-columns: 1fr; }
+}
+
+@media(max-width:560px) {
+  .container { width: 90%; }
+
+  .navbar { height: 70px; }
+
+  .nav-links { top: 70px; }
+
+  .logo { font-size: 21px; }
+
+  .hero-grid { padding-top: 65px; padding-bottom: 60px; }
+
+  .hero h1 { letter-spacing: -2px; }
+
+  .hero-content > p { font-size: 13px; }
+
+  .hero-visual { min-height: 330px; }
+
+  .design-card { width: 85%; }
+
+  .floating-label { font-size: 9px; padding: 11px; }
+
+  .stats-grid { grid-template-columns: repeat(2,1fr); row-gap: 25px; }
+
+  section { padding: 70px 0; }
+
+  .services-grid, .portfolio-grid, .process-grid { grid-template-columns: 1fr; }
+
+  .portfolio-card, .portfolio-card img { min-height: 270px; }
+
+  .about-art { min-height: 320px; padding: 20px; }
+
+  .contact-form { padding: 24px 17px; }
+
+  .footer-grid { grid-template-columns: 1fr; gap: 30px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Creative Design Studio",
+  "description": "Graphic design services including logo design, branding, social media creatives, posters, banners and marketing materials.",
+  "telephone": "+919011467516",
+  "sameAs": [
+    "https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng=="
+  ],
+  "areaServed": "India",
+  "serviceType": [
+    "Graphic Design",
+    "Logo Design",
+    "Brand Identity Design",
+    "Social Media Design",
+    "Banner Design",
+    "Brochure Design"
+  ]
+}
+</script>
+</head>
+
+<body>
+
+<div class="topbar">
+  ✦ CREATIVE IDEAS · PROFESSIONAL DESIGNS · STRONG BRAND IDENTITIES ✦
+</div>
+
+<header>
+  <nav class="navbar">
+    <a href="#home" class="logo">PIXEL<span>CRAFT.</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#services">SERVICES</a></li>
+      <li><a href="#portfolio">PORTFOLIO</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#contact" class="nav-btn">GET A DESIGN</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="hero-content">
+      <span class="tag">YOUR CREATIVE DESIGN PARTNER</span>
+
+      <h1>
+        We Make Your<br>
+        Brand Look<br>
+        <span class="gradient-text">Unforgettable.</span>
+      </h1>
+
+      <p>
+        Professional graphic design that makes businesses stand out.
+        From eye-catching logos to powerful social media creatives,
+        we turn your ideas into memorable visual experiences.
+      </p>
+
+      <a href="#contact" class="btn">START YOUR PROJECT →</a>
+      <a href="#portfolio" class="btn btn-outline">VIEW PORTFOLIO</a>
+    </div>
+
+    <div class="hero-visual">
+      <div class="design-card">
+        <div class="design-art">
+          <div class="art-label">CREATIVE DESIGN STUDIO / 2026</div>
+          <div class="art-circle"></div>
+          <div class="art-title">THINK<br>CREATE<br>INSPIRE.</div>
+          <div class="art-bottom">DESIGN THAT MAKES AN IMPACT.</div>
+        </div>
+      </div>
+
+      <div class="floating-label label-one">✦ BRAND IDENTITY</div>
+      <div class="floating-label label-two">✦ CREATIVE THINKING</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="container stats-grid">
+    <div class="stat">
+      <strong>01</strong>
+      <span>Creative Thinking</span>
+    </div>
+    <div class="stat">
+      <strong>02</strong>
+      <span>Custom Designs</span>
+    </div>
+    <div class="stat">
+      <strong>03</strong>
+      <span>Client Collaboration</span>
+    </div>
+    <div class="stat">
+      <strong>04</strong>
+      <span>Quality Focus</span>
+    </div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="tag">WHAT WE CREATE</span>
+      <h2>Creative Services For Every Business</h2>
+      <p>
+        Whether you are starting a new business or growing an existing
+        brand, we create professional designs that communicate your message.
+      </p>
+    </div>
+
+    <div class="services-grid">
+
+      <div class="service-card reveal">
+        <div class="service-icon">✦</div>
+        <h3>Logo Design</h3>
+        <p>Unique, memorable logo concepts that help your business build a recognizable identity.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">◈</div>
+        <h3>Brand Identity</h3>
+        <p>Consistent colors, typography and visual branding for a professional business image.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">▣</div>
+        <h3>Social Media Design</h3>
+        <p>Creative Instagram posts, Facebook creatives, stories and promotional advertisements.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">▤</div>
+        <h3>Banner & Poster Design</h3>
+        <p>Attractive promotional banners, event posters, advertising creatives and hoarding layouts.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">▧</div>
+        <h3>Brochure & Flyer</h3>
+        <p>Professional brochures, flyers, catalogues and marketing materials for your business.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">▱</div>
+        <h3>Business Card Design</h3>
+        <p>Elegant visiting cards, letterheads and stationery designs that create a lasting impression.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">📦</div>
+        <h3>Packaging Design</h3>
+        <p>Creative packaging and product label designs that help your products stand out.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">▶</div>
+        <h3>Digital Advertisements</h3>
+        <p>Promotional graphics and campaign creatives for online marketing and business promotions.</p>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">✎</div>
+        <h3>Custom Graphic Design</h3>
+        <p>Personalized creative designs according to your ideas, requirements and brand style.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="tag">OUR CREATIVE WORLD</span>
+      <h2>Designs That Speak Visually</h2>
+      <p>
+        Explore examples of the different creative styles and design
+        categories we can create for businesses and individuals.
+      </p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <div class="portfolio-card reveal">
+        <img src="https://images.unsplash.com/photo-1634942536790-2537a9a2c3f9?auto=format&fit=crop&w=900&q=85" alt="Creative brand identity and logo design example" loading="lazy">
+        <div class="portfolio-info">
+          <span>BRANDING</span>
+          <h3>Brand Identity</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal">
+        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=900&q=85" alt="Colorful graphic design artwork" loading="lazy">
+        <div class="portfolio-info">
+          <span>DIGITAL ART</span>
+          <h3>Creative Graphics</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal">
+        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=85" alt="Professional design and website branding project" loading="lazy">
+        <div class="portfolio-info">
+          <span>DESIGN</span>
+          <h3>Digital Creativity</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal">
+        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=900&q=85" alt="Abstract colorful graphic design" loading="lazy">
+        <div class="portfolio-info">
+          <span>VISUAL ART</span>
+          <h3>Color & Composition</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal">
+        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=85" alt="Professional branding and graphic design mockup" loading="lazy">
+        <div class="portfolio-info">
+          <span>BRAND DESIGN</span>
+          <h3>Business Branding</h3>
+        </div>
+      </div>
+
+      <div class="portfolio-card reveal">
+        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=900&q=85" alt="Creative digital design workspace" loading="lazy">
+        <div class="portfolio-info">
+          <span>CREATIVE WORK</span>
+          <h3>Digital Projects</h3>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="text-align:center;margin-top:35px;">
+      <a href="https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng==" target="_blank" rel="noopener noreferrer" class="btn">
+        SEE MORE ON INSTAGRAM ↗
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container about-grid">
+
+    <div class="about-art reveal">
+      <div class="about-art-inner">
+        <h3>IDEAS<br>INTO<br>VISUALS.</h3>
+        <p>CREATIVITY HAS NO LIMITS</p>
+      </div>
+    </div>
+
+    <div class="about-text reveal">
+      <span class="tag">ABOUT OUR STUDIO</span>
+      <h2>Good Design Is Good Business.</h2>
+
+      <p>
+        We believe every business has a story worth sharing.
+        Our goal is to transform your ideas into clear, attractive
+        and professional visual communication.
+      </p>
+
+      <p>
+        From small business promotions to complete brand identity,
+        we focus on understanding your requirements and creating
+        designs that match your vision.
+      </p>
+
+      <ul class="check-list">
+        <li>Designs tailored to your requirements</li>
+        <li>Clear communication throughout the project</li>
+        <li>Attention to detail and visual consistency</li>
+        <li>Digital-ready and print-ready design options</li>
+      </ul>
+
+      <a href="#contact" class="btn">DISCUSS YOUR PROJECT →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process">
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="tag">HOW WE WORK</span>
+      <h2>From Your Idea To Final Design</h2>
+      <p>A simple and transparent process to bring your creative ideas to life.</p>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-card reveal">
+        <div class="process-number">01</div>
+        <h3>Understand</h3>
+        <p>We understand your business, ideas, audience and design requirements.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-number">02</div>
+        <h3>Create</h3>
+        <p>We develop a creative design direction based on your requirements.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-number">03</div>
+        <h3>Review</h3>
+        <p>You review the design and share feedback for agreed revisions.</p>
+      </div>
+
+      <div class="process-card reveal">
+        <div class="process-number">04</div>
+        <h3>Deliver</h3>
+        <p>Receive the final approved design in the agreed file formats.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section>
+  <div class="container">
+
+    <div class="section-head reveal">
+      <span class="tag">WHY WORK WITH US</span>
+      <h2>Your Project Deserves Attention</h2>
+      <p>
+        A professional design experience should be creative,
+        collaborative and transparent from beginning to end.
+      </p>
+    </div>
+
+    <div class="trust-grid">
+
+      <div class="trust-card reveal">
+        <h3>Personal Communication</h3>
+        <p>Discuss your requirements directly and receive clear updates about your design project.</p>
+      </div>
+
+      <div class="trust-card reveal">
+        <h3>Transparent Process</h3>
+        <p>Understand the scope, pricing, delivery timeline and revision terms before work begins.</p>
+      </div>
+
+      <div class="trust-card reveal">
+        <h3>Quality-Focused Work</h3>
+        <p>We focus on visual quality, proper alignment, readability and designs suited to their purpose.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <div class="container reveal">
+    <span class="tag">LET'S CREATE SOMETHING GREAT</span>
+    <h2>Have An Idea? Let's Design It.</h2>
+    <p>
+      Give your business a professional visual identity.
+      Tell us what you need and let's discuss your next creative project.
+    </p>
+    <a href="https://wa.me/919011467516?text=Hello%2C%20I%20want%20to%20discuss%20a%20graphic%20design%20project." class="btn" target="_blank" rel="noopener noreferrer">
+      CHAT WITH US ON WHATSAPP →
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container contact-grid">
+
+    <div class="contact-info reveal">
+      <span class="tag">GET IN TOUCH</span>
+      <h2>Let's Talk About Your Project.</h2>
+      <p>
+        Need a logo, poster, banner, social media creative or complete
+        branding? Send us your requirements. We will connect with you
+        to discuss the project.
+      </p>
+
+      <div class="contact-detail">
+        <strong>CALL / WHATSAPP</strong>
+        <a href="tel:+919011467516">+91 90114 67516</a>
+      </div>
+
+      <div class="contact-detail">
+        <strong>INSTAGRAM</strong>
+        <a href="https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng==" target="_blank" rel="noopener noreferrer">
+          @scorpionsnet ↗
+        </a>
+      </div>
+
+      <div class="contact-detail">
+        <strong>AVAILABLE FOR</strong>
+        <span>Business Branding · Digital Design · Print Design</span>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+      <h3>Request A Design</h3>
+
+      <input type="text" id="name" placeholder="Your Full Name" required>
+
+      <input type="tel" id="phone" placeholder="Your Mobile Number" required>
+
+      <select id="service" required>
+        <option value="">Choose a Design Service</option>
+        <option>Logo Design</option>
+        <option>Brand Identity</option>
+        <option>Social Media Posts</option>
+        <option>Banner / Poster Design</option>
+        <option>Brochure / Flyer</option>
+        <option>Business Card</option>
+        <option>Packaging Design</option>
+        <option>Digital Advertisement</option>
+        <option>Other Graphic Design</option>
+      </select>
+
+      <textarea id="message" placeholder="Describe your design requirements..." required></textarea>
+
+      <button class="btn" type="submit">SEND PROJECT ENQUIRY →</button>
+
+      <p class="form-note">
+        Your enquiry will open in WhatsApp. You can review the message
+        before sending it.
+      </p>
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div>
+        <div class="footer-logo">PIXEL<span>CRAFT.</span></div>
+        <p>
+          Creative graphic design for modern businesses.
+          We turn ideas into meaningful visual identities
+          and professional marketing designs.
+        </p>
+      </div>
+
+      <div>
+        <h4>QUICK LINKS</h4>
+        <a href="#home">Home</a>
+        <a href="#services">Our Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div>
+        <h4>CONNECT WITH US</h4>
+        <a href="tel:+919011467516">9011467516</a>
+        <a href="https://wa.me/919011467516" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://www.instagram.com/scorpionsnet?dmpr=MXB6a2U0Nm42MWp2Ng==" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> PIXELCRAFT Creative Design Studio. All Rights Reserved.
+    </div>
+
+  </div>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/919011467516?text=Hello%2C%20I%20need%20graphic%20design%20services."
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat on WhatsApp">✆</a>
+
+<script>
+  // Mobile navigation
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('active');
+    menuBtn.setAttribute('aria-expanded', open);
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navLinks.classList.remove('active');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.textContent = '☰';
+    });
+  });
+
+  // Scroll reveal animation
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.reveal').forEach(element => {
+    observer.observe(element);
+  });
+
+  // Footer year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // WhatsApp enquiry form
+  document.getElementById('contactForm').addEventListener('submit', function(event) {
+    event.preventDefault();
+
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    const message = document.getElementById('message').value.trim();
+
+    if (!name || !phone || !service || !message) {
+      alert('Please fill in all fields.');
+      return;
+    }
+
+    const text =
+      `Hello! I want to enquire about graphic design services.\n\n` +
+      `Name: ${name}\n` +
+      `Mobile: ${phone}\n` +
+      `Service: ${service}\n` +
+      `Requirements: ${message}`;
+
+    const url = 'https://wa.me/919011467516?text=' + encodeURIComponent(text);
+
+    window.open(url, '_blank', 'noopener,noreferrer');
+  });
+</script>
+
+</body>
+</html>
